@@ -1,0 +1,6 @@
+// Components
+export { default as BaseCard } from './components/BaseCard.vue';
+export { default as BaseButton } from './components/BaseButton.vue';
+export { default as BaseInput } from './components/BaseInput.vue';
+export { default as BaseModal } from './components/BaseModal.vue';
+export { default as ProductCard } from './components/ProductCard.vue';

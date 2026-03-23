@@ -1,0 +1,11 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "paths": {
+      "@start33/shared-types": ["../../packages/shared-types/src"]
+    }
+  },
+  "include": ["src/**/*", "**/*.vue", "**/*.scss"]
+}

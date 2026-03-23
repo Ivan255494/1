@@ -1,0 +1,12 @@
+{
+  "recommendations": [
+    "Vue.volar",
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "Vue.vscode-typescript-vue-plugin",
+    "bradlc.vscode-tailwindcss",
+    "csstools.postcss",
+    "stylelint.vscode-stylelint",
+    "ms-vscode.vscode-typescript-next"
+  ]
+}

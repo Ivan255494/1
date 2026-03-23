@@ -1,0 +1,26 @@
+{
+  "name": "@start33/web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@start33/shared-types": "workspace:*",
+    "@start33/ui": "workspace:*",
+    "vue": "^3.4.0",
+    "vue-router": "^4.2.5",
+    "pinia": "^2.1.7",
+    "axios": "^1.6.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.3",
+    "typescript": "^5.4.0",
+    "vite": "^5.1.0",
+    "vue-tsc": "^2.0.0",
+    "sass": "^1.70.0"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "files": {
+    "apps/web/.turbo/turbo-build.log": {
+      "size": 1725,
+      "mtime_nanos": 1774090101584996000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/dist/assets": { "size": 0, "mtime_nanos": 0, "mode": 0, "is_dir": true },
+    "apps/web/dist/assets/HomeView-BwNPYodb.css": {
+      "size": 443,
+      "mtime_nanos": 1774090101491916800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/dist/assets/LoginView-BCrm0VY5.js": {
+      "size": 765,
+      "mtime_nanos": 1774090101494645700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/dist/assets/CatalogView-CAX-HK6p.css": {
+      "size": 341,
+      "mtime_nanos": 1774090101491916800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/dist/assets/CartView-Bb7vImoa.js": {
+      "size": 800,
+      "mtime_nanos": 1774090101494645700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/dist/assets/CatalogView-YwlINbqK.js": {
+      "size": 638,
+      "mtime_nanos": 1774090101491916800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/dist/assets/CartView-DD4X3DcJ.css": {
+      "size": 69,
+      "mtime_nanos": 1774090101491916800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/dist/assets/LoginView-RIXiacvq.css": {
+      "size": 432,
+      "mtime_nanos": 1774090101491916800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/dist": { "size": 0, "mtime_nanos": 0, "mode": 0, "is_dir": true },
+    "apps/web/dist/assets/HomeView-D3Zi1yl-.js": {
+      "size": 614,
+      "mtime_nanos": 1774090101491916800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/dist/index.html": {
+      "size": 496,
+      "mtime_nanos": 1774090101491916800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/dist/assets/index-DI36DYs2.js": {
+      "size": 134994,
+      "mtime_nanos": 1774090101491916800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/dist/assets/index-C72iKoUl.css": {
+      "size": 1674,
+      "mtime_nanos": 1774090101491916800,
+      "mode": 420,
+      "is_dir": false
+    }
+  },
+  "order": [
+    "apps/web/.turbo/turbo-build.log",
+    "apps/web/dist",
+    "apps/web/dist/assets",
+    "apps/web/dist/assets/CartView-Bb7vImoa.js",
+    "apps/web/dist/assets/CartView-DD4X3DcJ.css",
+    "apps/web/dist/assets/CatalogView-CAX-HK6p.css",
+    "apps/web/dist/assets/CatalogView-YwlINbqK.js",
+    "apps/web/dist/assets/HomeView-BwNPYodb.css",
+    "apps/web/dist/assets/HomeView-D3Zi1yl-.js",
+    "apps/web/dist/assets/LoginView-BCrm0VY5.js",
+    "apps/web/dist/assets/LoginView-RIXiacvq.css",
+    "apps/web/dist/assets/index-C72iKoUl.css",
+    "apps/web/dist/assets/index-DI36DYs2.js",
+    "apps/web/dist/index.html"
+  ]
+}
